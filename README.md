@@ -1,4 +1,5 @@
 THMD File Sorter Windows Version
+
 Aplikasi ini membantu workflow anda untuk menyortir ribuan foto dalam hitungan detik.
 
 Fitur Utama:
